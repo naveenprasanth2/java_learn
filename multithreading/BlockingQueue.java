@@ -51,10 +51,10 @@
 // }
 // }
 
-// class Producer implements Runnable {
+// class multi_thread.Producer implements Runnable {
 // private final BlockingQueue queue;
 
-// public Producer(BlockingQueue queue) {
+// public multi_thread.Producer(BlockingQueue queue) {
 // this.queue = queue;
 // }
 
@@ -73,18 +73,18 @@
 // public static void main(String[] args) {
 // BlockingQueue sharedQueue = new BlockingQueue(3);
 
-// Thread producerThread = new Thread(new Producer(sharedQueue), "Producer");
-// Thread consumerThread = new Thread(new Consumer(sharedQueue), "Consumer");
+// Thread producerThread = new Thread(new multi_thread.Producer(sharedQueue), "multi_thread.Producer");
+// Thread consumerThread = new Thread(new multi_thread.Consumer(sharedQueue), "multi_thread.Consumer");
 
 // producerThread.start();
 // consumerThread.start();
 // }
 // }
 
-// class Consumer implements Runnable {
+// class multi_thread.Consumer implements Runnable {
 // private final BlockingQueue queue;
 
-// public Consumer(BlockingQueue queue) {
+// public multi_thread.Consumer(BlockingQueue queue) {
 // this.queue = queue;
 // }
 

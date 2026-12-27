@@ -1,3 +1,5 @@
+package multi_thread;
+
 import java.util.LinkedList;
 import java.util.Queue;
 import java.util.concurrent.ExecutorService;
@@ -54,8 +56,8 @@ public class MyLockQueue<E> {
 
     public static void main(String[] args) throws InterruptedException {
         MyLockQueue<Integer> queue = new MyLockQueue<>(10);
-        Thread producer = new Thread(new Producer<>(queue), "Producer");
-        Thread consumer = new Thread(new Consumer<>(queue), "Consumer");
+        Thread producer = new Thread(new Producer<>(queue), "multi_thread.Producer");
+        Thread consumer = new Thread(new Consumer<>(queue), "multi_thread.Consumer");
         ExecutorService executorService = Executors.newFixedThreadPool(2);
         executorService.execute(producer);
         executorService.execute(consumer);

@@ -89,8 +89,8 @@ public class BlockingQueue2 {
 
     public static void main(String[] args) {
         BlockingQueue2 queue2 = new BlockingQueue2(10);
-        Thread producer = new Thread(new Producer(queue2), "Producer");
-        Thread consumer = new Thread(new Consumer(queue2), "Consumer");
+        Thread producer = new Thread(new Producer(queue2), "multi_thread.Producer");
+        Thread consumer = new Thread(new Consumer(queue2), "multi_thread.Consumer");
         producer.start();
         consumer.start();
     }
